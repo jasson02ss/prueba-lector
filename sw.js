@@ -1,6 +1,6 @@
 // Guarda la página de prueba para usarla sin conexión. ARCHIVOS y VERSION se rellenan al compilar.
-const VERSION = 'prueba-8a6bcb05e357'
-const ARCHIVOS = ["LICENCIAS.txt","app.webmanifest","assets/index-CAo9O7VH.js","assets/worker-bundle-Dx5mKZOL.js","assets/worker-gLvtdQkT.js","icono-180.png","icono-192.png","icono-512.png","./","libarchive/libarchive.wasm","libarchive/worker-bundle.js"]
+const VERSION = 'prueba-54f9e27d0325'
+const ARCHIVOS = ["LICENCIAS.txt","app.webmanifest","assets/index-Lyt_4o9T.js","assets/worker-BzfW7JBr.js","assets/worker-bundle-Dx5mKZOL.js","icono-180.png","icono-192.png","icono-512.png","./","libarchive/libarchive.wasm","libarchive/worker-bundle.js"]
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS.map(a => new Request(a, { cache: 'reload' })))).then(() => self.skipWaiting()))
 })
